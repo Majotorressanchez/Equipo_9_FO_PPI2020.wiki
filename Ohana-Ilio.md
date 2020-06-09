@@ -18,9 +18,27 @@ Cabe destacar que el tiempo de permanencia en el refugio de los cachorros es muc
 
 Según datos del Instituto de Protección y Bienestar Familiar, en los meses de enero y febrero son abandonadas alrededor de 120.000 mascotas, dejando a estos animalitos sin un hogar en el que estar.
 
-# Visión
+#**Visión**
 
 Es un **proyecto** para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de **adopciones**, **apadrinamiento** o **denuncias de maltratos**. Se llama **Ohana llio** y permitirá al interesado mantente un contacto permanente con las **fundaciones** encargadas de animales vulnerables y a las cuales puedes realizar **aportes monetarios o alimentos**.
 En comparación con modelos de adopción tradicionales, Ohana llio busca, por medio de información, **concienciar a las personas del rol fundamental** que tienen en la disminución del abandono animal.
 
+
+#**Proyectos similares**
+
+## **Chuby**
+Esta plataforma tiene la particularidad de que, además de tener un gran abanico de
+opciones para elegir nuestra mascota preferida, tenemos la otra cara de la moneda,
+es decir, la de dar visibilidad para aquellos animales que encontramos tirados en la
+calle o que no tengamos las condiciones para mantener a una mascota por múltiples
+circunstancias. En los detalles, podemos destacar si es dado en adopción, si
+necesita hogar temporalmente o incluso si se nos ha perdido el animal.
+
+## **Amazdog**
+Una app que basa su existencia en la raza perruna, ya que no solo se dedica a
+brindarles una segunda oportunidad a estos animales, sino que su enfoque va
+mucho más allá. La plataforma ofrece un catálogo de todo lo que podemos hacer
+con nuestra mascota, por ejemplo, las playas que podemos visitar juntos, los hoteles
+que aceptan perros en sus estancias, las clínicas más cercanas en base a nuestra
+localización, etc.
 
