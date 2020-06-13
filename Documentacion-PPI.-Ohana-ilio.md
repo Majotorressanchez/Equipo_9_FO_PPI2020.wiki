@@ -42,7 +42,7 @@ Una app que basa su existencia en la raza perruna, ya que no solo se dedica a br
 
 **Requisitos**
 
-* Requisitos no funcionales 
+* **Requisitos no funcionales** 
 
 •	Verse claramente en celulares, computadores, tablets, etc. Sin perder una buena resolución. Adaptar la pantalla a los diferentes tamaños, a las características del dispositivo.
 •	Se debe considerar una aplicación segura, que pida los permisos netamente necesarios para la totalidad de sus funciones.
@@ -50,7 +50,7 @@ Una app que basa su existencia en la raza perruna, ya que no solo se dedica a br
 •	Debe funcionar en los distintos sistemas operativos.
 •	Tener fiabilidad, que el usuario confíe en que su dinero va a llegar a la causa justa.
 
-*** Requisitos funcionales **
+* **Requisitos funcionales**
 
 •	El sistema necesita una base de datos, para guardar información la información de usuario, tales como teléfono, dirección, datos personales. Ya sea para adopción, apadrinamiento, o donaciones. También para almacenar las imágenes que los usuarios manden en los reportes 
 •	La aplicación necesitara accesos al dispositivo tales como la ubicación, imágenes.
