@@ -62,3 +62,7 @@ Una app que basa su existencia en la raza perruna, ya que no solo se dedica a br
 •	Una galería de fotos de las mascotas que están disponibles para la adopción y para apadrinar.
 •	El sistema debe permitir cambiar su idioma 
 •	El sistema debe tener acceso a los diferentes métodos de transferencia como lo son MasterCard, visa, PayPal, etc…
+
+**Matriz poder/interés**
+
+https://www.canva.com/design/DAD-yICyl2k/FzFZZccAIX21aaCdcxkPHg/view?utm_content=DAD-yICyl2k&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
