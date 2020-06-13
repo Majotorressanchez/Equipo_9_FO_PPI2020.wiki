@@ -45,10 +45,15 @@ Una app que basa su existencia en la raza perruna, ya que no solo se dedica a br
 * **Requisitos no funcionales** 
 
 •	Verse claramente en celulares, computadores, tablets, etc. Sin perder una buena resolución. Adaptar la pantalla a los diferentes tamaños, a las características del dispositivo.
+
 •	Se debe considerar una aplicación segura, que pida los permisos netamente necesarios para la totalidad de sus funciones.
+
 •	Interfaz amigable, interactiva e intuitiva para el usuario.
+
 •	Debe funcionar en los distintos sistemas operativos.
+
 •	Tener fiabilidad, que el usuario confíe en que su dinero va a llegar a la causa justa.
+
 
 * **Requisitos funcionales**
 
