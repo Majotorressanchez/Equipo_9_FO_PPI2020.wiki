@@ -26,7 +26,7 @@ Es un proyecto para personas que desean participar en el mejoramiento de la cali
 
 **Tablero de Visión del Producto.**
 
-https://www.canva.com/design/DAD_Fwi1th8/xfwV9-SVMuiYpKjvcJF6ig/view?utm_content=DAD_Fwi1th8&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
+https://www.canva.com/design/DAD_F-EdlN0/R5LtMjSpGt2Fngrc6_A_xg/view?utm_content=DAD_F-EdlN0&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
 
 **Validación de usuarios** 
 
