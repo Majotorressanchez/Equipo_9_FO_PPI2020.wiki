@@ -58,14 +58,23 @@ Una app que basa su existencia en la raza perruna, ya que no solo se dedica a br
 * **Requisitos funcionales**
 
 •	El sistema necesita una base de datos, para guardar información la información de usuario, tales como teléfono, dirección, datos personales. Ya sea para adopción, apadrinamiento, o donaciones. También para almacenar las imágenes que los usuarios manden en los reportes 
+
 •	La aplicación necesitara accesos al dispositivo tales como la ubicación, imágenes.
+
 •	Tener un apartado con las preguntas frecuentes como, ¿Cómo donar?, ¿Cómo es el proceso de apadrinamiento?, ¿Qué fundaciones están ligadas con nosotros?
+
 •	Tener un rango en la ciudad bastante amplio para poder acceder a la mayoría de reportes posibles.
+
 •	Aplicación intuitiva y de fácil entendimiento.
+
 •	Actualización de la página, a la hora de que alguna mascota sea adoptada, haya sido rescatada, o haya sido apadrinada.
+
 •	El campo nombre solo recibe caracteres alfabéticos.
+
 •	Una galería de fotos de las mascotas que están disponibles para la adopción y para apadrinar.
+
 •	El sistema debe permitir cambiar su idioma 
+
 •	El sistema debe tener acceso a los diferentes métodos de transferencia como lo son MasterCard, visa, PayPal, etc…
 
 **Matriz poder/interés**
