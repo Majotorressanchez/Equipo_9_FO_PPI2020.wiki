@@ -1,5 +1,18 @@
 **Diagrama Espina de pescado de causa y efecto**
 
+<table>
+  <tr>
+    <td>El tamaño que ella necesite</td>
+    <td>Celda 2</td>
+    <td>Celda 3</td>
+  </tr>
+  <tr>
+    <td>Celda 4</td>
+    <td>Celda 5</td>
+    <td>Celda 6</td>
+  </tr>
+</table>
+
 https://www.canva.com/design/DAD8zHuzJes/jckmMW9GIOGrZ2yEw_MdPw/view?utm_content=DAD8zHuzJes&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
 
 **Contexto del problema**
