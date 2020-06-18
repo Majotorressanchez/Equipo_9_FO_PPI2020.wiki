@@ -1,12 +1,25 @@
 Ohana ilio
 
-`Resumen`
-Ohana ilio es una aplicación web pensada en la disminución del maltrato animal en Medellín principalmente, es crear una plataforma en la cual tanto como personas como interesadas en adoptar, donar o incluso apadrinar, también para los que quieran hacer parte del cambio y denunciar casos de maltrato o abandono. Se trabajara de la mano de fundaciones especializadas en este tema. Ohana ilio es una solución para apoyar a estos seres que no se defienden pero sienten. 
+**## Resumen****
 
+Ohana ilio es una aplicación web pensada en la disminución del maltrato animal, principalmente en Medellín. Se creará una plataforma en la cual personas interesadas en adoptar, donar e incluso apadrinar tengan un lugar donde ayudar. Esto también para los que quieran hacer parte del cambio y denunciar casos de maltrato o abandono. Se trabajara de la mano de fundaciones especializadas en este tema. Ohana ilio es una solución para apoyar a estos seres que no se defienden pero sienten. 
 
+**## Diagrama Espina de pescado de causa y efecto**
 
+https://www.canva.com/design/DAD8zHuzJes/jckmMW9GIOGrZ2yEw_MdPw/view?utm_content=DAD8zHuzJes&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
 
-
-**Declaración de la situación**
+**## Declaración de la situación****
 
 El incremento del abandono animal en más de un 10% anualmente desde el 2016, producto del desinterés de los ciudadanos y los entes gubernamentales, ha visto impactada la calidad de vida de más de 2 millones de mascotas que se encuentran en situación de calle y que a su vez, general problemas de salud pública.
+
+**## Visión**
+
+Es un proyecto para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de adopciones, apadrinamiento o denuncias de maltratos. Se llama Ohana llio y permitirá al interesado mantente un contacto permanente con las fundaciones encargadas de animales vulnerables y a las cuales puedes realizar aportes monetarios o alimentos. En comparación con modelos de adopción tradicionales, Ohana llio busca, por medio de información, concienciar a las personas del rol fundamental que tienen en la disminución del abandono animal.
+
+**## Identificación de los interesados **
+
+https://www.canva.com/design/DAD-yICyl2k/FzFZZccAIX21aaCdcxkPHg/view?utm_content=DAD-yICyl2k&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
+
+Validación de usuarios
+
+https://juanmoralesm.typeform.com/to/IAqHx4
