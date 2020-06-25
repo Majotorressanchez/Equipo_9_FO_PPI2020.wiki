@@ -26,20 +26,13 @@ Es un proyecto para personas que desean participar en el mejoramiento de la cali
 
 **Tablero de Visión del Producto.**
 
-<table>
-  <tr>
-    <td>Visión</td>
-    <td>Es un proyecto para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de adopciones, apadrinamiento o denuncias de maltratos. Se llama Ohana llio y permitirá al interesado mantente un contacto permanente con las fundaciones encargadas de animales vulnerables y a las cuales puedes realizar aportes monetarios o alimentos. En comparación con modelos de adopción tradicionales, Ohana llio busca, por medio de información, concienciar a las personas del rol fundamental que tienen en la disminución del abandono animal.</td>
-  </tr>
-  <tr>
-    <td>Interesados</td>
-    <td>Fundaciones: Usuario que proporciona datos sobre los animales. </td>
-  </tr>
-<tr>
-<td>Interesados</td>
-<td>Familias: Usuarios interesados en adoptar</td>
-</tr>
-</table>
+
+
+
+
+
+
+
 
 
 
