@@ -26,9 +26,7 @@ Es un proyecto para personas que desean participar en el mejoramiento de la cali
 
 **Tablero de Visión del Producto.**
 
-
-https://drive.google.com/file/d/1OiJOTXsT9nFSQXioyzlOnhNSOA6Ft5hp/view
-
+https://drive.google.com/file/d/1PQ8EkVXBlJJx1q500YCwrapk7N8ABx0n/view?usp=sharing
 
 **Validación de usuarios** 
 
