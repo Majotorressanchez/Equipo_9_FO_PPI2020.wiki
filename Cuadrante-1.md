@@ -22,7 +22,7 @@ https://www.canva.com/design/DAD-yICyl2k/FzFZZccAIX21aaCdcxkPHg/view?utm_content
 
 ## Tablero de visión
 
-https://drive.google.com/file/d/1OiJOTXsT9nFSQXioyzlOnhNSOA6Ft5hp/view?usp=sharing
+https://drive.google.com/file/d/1GTctASyvuliPL4eEuUhUg9DvDgHQ7Igj/view?usp=sharing
 
 ## **Validación de usuarios**
 
