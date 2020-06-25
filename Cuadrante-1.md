@@ -20,6 +20,10 @@ Es un proyecto para personas que desean participar en el mejoramiento de la cali
 
 https://www.canva.com/design/DAD-yICyl2k/FzFZZccAIX21aaCdcxkPHg/view?utm_content=DAD-yICyl2k&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
 
+## Tablero de visión
+
+https://drive.google.com/file/d/1OiJOTXsT9nFSQXioyzlOnhNSOA6Ft5hp/view?usp=sharing
+
 ## **Validación de usuarios**
 
 https://juanmoralesm.typeform.com/to/IAqHx4
