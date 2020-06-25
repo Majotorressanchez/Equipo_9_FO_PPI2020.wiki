@@ -1,27 +1,5 @@
 **Diagrama Espina de pescado de causa y efecto**
 
-<table>
-  <tr>
-    <td>Celda 1</td>
-    <td>Celda 2</td>
-    <td>Celda 3</td>
-    <td>Celda 4</td>
-    <td>Celda 5</td>
-    <td>Celda 6</td>
-  </tr>
-  <tr>
-    <td>Celda 1</td>
-    <td>Celda 2</td>
-    <td>Celda 3</td>
-    <td>Celda 4</td>
-    <td>Celda 5</td>
-    <td>Celda 6</td>
-    <td>Celda 4</td>
-    <td>Celda 5</td>
-    <td>Celda 6</td>
-  </tr>
-</table>
-
 https://www.canva.com/design/DAD8zHuzJes/jckmMW9GIOGrZ2yEw_MdPw/view?utm_content=DAD8zHuzJes&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
 
 **Contexto del problema**
@@ -44,11 +22,26 @@ El incremento del abandono animal en más de un 10% anualmente desde el 2016, pr
 
 **Visión del producto**
 
-Es un proyecto para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de adopciones, apadrinamiento o denuncias de maltratos. Se llama Ohana llio y permitirá al interesado mantente un contacto permanente con las fundaciones encargadas de animales vulnerables y a las cuales puedes realizar aportes monetarios o alimentos. En comparación con modelos de adopción tradicionales, Ohana llio busca, por medio de información, concienciar a las personas del rol fundamental que tienen en la disminución del abandono animal.  
+Es un proyecto para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de adopciones, apadrinamiento o denuncias de maltratos. Se llama Ohana ilio y permitirá al interesado mantente un contacto permanente con las fundaciones encargadas de animales vulnerables y a las cuales puedes realizar aportes monetarios o alimentos. En comparación con modelos de adopción tradicionales, Ohana ilio busca, por medio de información, concienciar a las personas del rol fundamental que tienen en la disminución del abandono animal.  
 
 **Tablero de Visión del Producto.**
 
-https://www.canva.com/design/DAD_F-EdlN0/R5LtMjSpGt2Fngrc6_A_xg/view?utm_content=DAD_F-EdlN0&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
+<table>
+  <tr>
+    <td>Visión</td>
+    <td>Es un proyecto para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de adopciones, apadrinamiento o denuncias de maltratos. Se llama Ohana llio y permitirá al interesado mantente un contacto permanente con las fundaciones encargadas de animales vulnerables y a las cuales puedes realizar aportes monetarios o alimentos. En comparación con modelos de adopción tradicionales, Ohana llio busca, por medio de información, concienciar a las personas del rol fundamental que tienen en la disminución del abandono animal.</td>
+  </tr>
+  <tr>
+    <td>Interesados</td>
+    <td>Fundaciones: Usuario que proporciona datos sobre los animales. </td>
+  </tr>
+<tr>
+<td>Interesados</td>
+<td>Familias: Usuarios interesados en adoptar</td>
+</tr>
+</table>
+
+
 
 **Validación de usuarios** 
 
