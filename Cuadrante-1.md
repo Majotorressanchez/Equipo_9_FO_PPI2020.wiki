@@ -22,24 +22,34 @@ https://drive.google.com/file/d/1PQ8EkVXBlJJx1q500YCwrapk7N8ABx0n/view?usp=shari
 
 <table>
   <tr>
-    <th>Hoy</th>
-    <th>Mañana</th>
-    <th>Sábado</th>
+    <th>Visión</th>
+    <th>Interesados</th>
+    <th>Necesidades</th>
+    <th>Características del producto</th>
+    <th>Beneficios</th>
   </tr>
   <tr>
-    <td>Soleado</td>
-    <td>Mayormente soleado</td>
-    <td>Parcialmente nublado</td>
+    <td>Es un proyecto para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de adopciones,
+apadrinamiento o denuncias de maltratos. Se llama Ohana ilio y permitirá al interesado mantenter un contacto permanente con las fundaciones
+encargadas de animales vulnerables y a las cuales puedes realizar aportes monetarios o alimentos. En comparación con modelos de adopción
+tradicionales, Ohana llio busca, por medio de información, concienciar a las personas del rol fundamental que tienen en la disminución del abandono
+animal.</td>
+    <td>Fundaciones: Usuario que proporciona de datos sobre los animales.</td>
+    <td>Incrementar el número de adopciones.</td>
+    <td>Permitir al usuario adoptar y darle una buena vida a un animal.</td>
+    <td>Brindar más formas y métodos de adopción. </td>
   </tr>
   <tr>
-    <td>19°C</td>
-    <td>17°C</td>
-    <td>12°C</td>
+    <td></td>
+    <td>*Familias: Usuario interesado en adoptar.</td>
+    <td>Mejorar la calidad de vida de los animales en la ciudad de Medellín.</td>
   </tr>
   <tr>
     <td>E 13 km/h</td>
-    <td>E 11 km/h</td>
-    <td>S 16 km/h</td>
+    <td>*Entidades de rescate animal:Prestará soporte y atención a ciertos casos.</td>
+    <td>Permite publicar la desaparición de mascotas.</td>
+  </tr>
+<td>Permitir al usuario adoptar y darle una buena vida a un animal.</td>
   </tr>
 </table>
 
