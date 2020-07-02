@@ -41,13 +41,17 @@ animal.</td>
   </tr>
   <tr>
     <td></td>
-    <td>*Familias: Usuario interesado en adoptar.</td>
+    <td>Familias: Usuario interesado en adoptar.</td>
     <td>Mejorar la calidad de vida de los animales en la ciudad de Medellín.</td>
+    <td>Permitir al usuario reportar animales en peligro y situación de calle.</td>
+    <td>Motivar a las familias a adoptar.</td>
   </tr>
   <tr>
     <td>E 13 km/h</td>
-    <td>*Entidades de rescate animal:Prestará soporte y atención a ciertos casos.</td>
+    <td>Entidades de rescate animal:Prestará soporte y atención a ciertos casos.</td>
     <td>Permite publicar la desaparición de mascotas.</td>
+    <td>Permitir al usuario apadrinar y tener un control de su estado.</td>
+    <td>Disminuir el abandono animal y el maltrato.</td>
   </tr>
 <td>Permitir al usuario adoptar y darle una buena vida a un animal.</td>
   </tr>
