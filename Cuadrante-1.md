@@ -47,13 +47,31 @@ animal.</td>
     <td>Motivar a las familias a adoptar.</td>
   </tr>
   <tr>
-    <td>E 13 km/h</td>
+    <td></td>
     <td>Entidades de rescate animal:Prestará soporte y atención a ciertos casos.</td>
     <td>Permite publicar la desaparición de mascotas.</td>
     <td>Permitir al usuario apadrinar y tener un control de su estado.</td>
     <td>Disminuir el abandono animal y el maltrato.</td>
   </tr>
-<td>Permitir al usuario adoptar y darle una buena vida a un animal.</td>
+    <td></td>
+    <td>Patrocinadores: Ayuda monetaria.</td>
+    <td>Generar conciencia del impacto que puede tener el abandono y maltrato animal.</td>
+    <td>Permitir al usuario conocer de sobre cuáles son las entidades encargadas del maltrato y abandono.</td>
+    <td>Disminuir problemas de salud pública.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>Dar a conocer los cuidados necesarios que requieren una mascota.</td>
+    <td></td>
+    <td>Mejorar la calidad de vida de los animales callejeros.</td>
+  </tr>
+    <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>Ayudar las fundaciones a tener más difusión.</td>
   </tr>
 </table>
 
