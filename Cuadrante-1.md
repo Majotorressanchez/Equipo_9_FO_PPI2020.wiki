@@ -1,9 +1,5 @@
 # **Ohana ilio**
 
-## **Resumen**
-
-Ohana ilio es una aplicación web pensada en la disminución del maltrato animal, principalmente en Medellín. Se creará una plataforma en la cual personas interesadas en adoptar, donar e incluso apadrinar tengan un lugar donde ayudar. Esto también para los que quieran hacer parte del cambio y denunciar casos de maltrato o abandono. Se trabajará de la mano de fundaciones especializadas en este tema. Ohana ilio es una solución para apoyar a estos seres que no se defienden pero sienten. 
-
 ## **Diagrama Espina de pescado de causa y efecto**
 
 https://www.canva.com/design/DAD8zHuzJes/jckmMW9GIOGrZ2yEw_MdPw/view?utm_content=DAD8zHuzJes&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
