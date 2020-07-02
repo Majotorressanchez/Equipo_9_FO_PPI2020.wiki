@@ -20,11 +20,6 @@ https://www.canva.com/design/DAD-yICyl2k/FzFZZccAIX21aaCdcxkPHg/view?utm_content
 
 https://drive.google.com/file/d/1PQ8EkVXBlJJx1q500YCwrapk7N8ABx0n/view?usp=sharing
 
-## **Validación de usuarios**
-
-https://juanmoralesm.typeform.com/to/IAqHx4
-
-
 <table>
   <tr>
     <th>Hoy</th>
@@ -47,3 +42,7 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <td>S 16 km/h</td>
   </tr>
 </table>
+
+## **Validación de usuarios**
+
+https://juanmoralesm.typeform.com/to/IAqHx4
