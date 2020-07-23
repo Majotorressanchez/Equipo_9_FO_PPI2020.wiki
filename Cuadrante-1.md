@@ -83,10 +83,10 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <th>5. ¿Darías alguna justificación a la hora de maltratar a un animal?</th>
   </tr>
   <tr>
-    <td>Respuesta 1: Traumas, estrés y enfermedades.</td>
+    <td>a. Traumas, estrés y enfermedades.</td>
     <td></td>
-    <td>Respuesta 1: Si, aún falta más castigos para quienes maltratan animales.</td>
-    <td>Respuesta 1: No hay multas</td>
+    <td>a. Si, aún falta más castigos para quienes maltratan animales.</td>
+    <td>a. No hay multas</td>
     <td></td>
   </tr>
   <tr>
