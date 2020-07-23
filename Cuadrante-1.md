@@ -101,11 +101,12 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <td></td>
     <td>Respuesta 3:</td>
     <td>Respuesta 3:</td>
-    <td><td>
+    <td></td>
   </tr>
+    <td>Respuesta 4:</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>Respuesta 4:</td>
+    <td>Respuesta 4:</td>
     <td></td>
   </tr>
   
