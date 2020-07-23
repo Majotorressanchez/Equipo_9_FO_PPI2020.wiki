@@ -90,23 +90,23 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <td></td>
   </tr>
   <tr>
-    <td>Respuesta 2: No tienen ninguna repercusión.</td>
+    <td>b. No tienen ninguna repercusión.</td>
     <td></td>
-    <td>Respuesta 2: No, la ley está siendo justa.</td>
-    <td>Respuesta 2: De 5 a 50 SLMMLV.</td>
+    <td>b. No, la ley está siendo justa.</td>
+    <td>b. De 5 a 50 SLMMLV.</td>
     <td></td>
   </tr>
   <tr>
-    <td>Respuesta 3: Los animales no sienten.</td>
+    <td>c. Los animales no sienten.</td>
     <td></td>
-    <td>Respuesta 3: No debería de haber ley contra esto.</td>
-    <td>Respuesta 3: De 1 a 2 SLMMLV.</td>
+    <td>c. No debería de haber ley contra esto.</td>
+    <td>c. De 1 a 2 SLMMLV.</td>
     <td></td>
   </tr>
-    <td>Respuesta 4:</td>
+    <td>d.</td>
     <td></td>
-    <td>Respuesta 4: </td>
-    <td>Respuesta 4: De 10 a 15 SLMMLV.</td>
+    <td>d.</td>
+    <td>d. De 10 a 15 SLMMLV.</td>
     <td></td>
   </tr>
 </table>
@@ -120,28 +120,28 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <th>10. ¿Qué esperas encontrar en nuestra aplicación?</th>
   </tr>
   <tr>
-    <td>Respuesta 1: Iría a defender al animal.</td>
-    <td>Respuesta 1: 2.000 animales en situación de calle.</td>
-    <td>Respuesta 1: Adoptar</td>
-    <td>Respuesta 1: Si</td>
+    <td>a. Iría a defender al animal.</td>
+    <td>a. 2.000 animales en situación de calle.</td>
+    <td>a. Adoptar</td>
+    <td>a. Si</td>
     <td></td>
   </tr>
   <tr>
-    <td>Respuesta 2: No hago nada.</td>
-    <td>Respuesta 2: 6.000 animales en situación de calle.</td>
-    <td>Respuesta 2: Comprar</td>
-    <td>Respuesta 2: No</td>
+    <td>b. No hago nada.</td>
+    <td>b. 6.000 animales en situación de calle.</td>
+    <td>b. Comprar</td>
+    <td>b. No</td>
     <td></td>
   </tr>
   <tr>
-    <td>Respuesta 3: Dejo que alguien más haga algo más.</td>
-    <td>Respuesta 3: Más de un millón de animales en situación de calle.</td>
+    <td>c. Dejo que alguien más haga algo más.</td>
+    <td>c. Más de un millón de animales en situación de calle.</td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-    <td>Respuesta 4: Llamo a la Sociedad Protectora De Animales</td>
-    <td>Respuesta 4:</td>
+    <td>d. Llamo a la Sociedad Protectora De Animales</td>
+    <td>d.</td>
     <td></td>
     <td></td>
     <td></td>
