@@ -84,10 +84,10 @@ https://juanmoralesm.typeform.com/to/IAqHx4
   </tr>
   <tr>
     <td>Respuesta 1:</td>
-    <td>Fundaciones: Usuario que proporciona de datos sobre los animales.</td>
-    <td>Incrementar el número de adopciones.</td>
-    <td>Permitir al usuario adoptar y darle una buena vida a un animal.</td>
-    <td>Brindar más formas y métodos de adopción. </td>
+    <td></td>
+    <td>Respuesta 1:</td>
+    <td>Respuesta 1:</td>
+    <td></td>
   </tr>
   <tr>
     <td>Familias: Usuario interesado en adoptar.</td>
