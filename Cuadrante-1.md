@@ -90,10 +90,11 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <td></td>
   </tr>
   <tr>
-    <td>Familias: Usuario interesado en adoptar.</td>
+    <td>Respuesta 2:</td>
     <td>Mejorar la calidad de vida de los animales en la ciudad de Medellín.</td>
-    <td>Permitir al usuario reportar animales en peligro y situación de calle.</td>
-    <td>Motivar a las familias a adoptar.</td>
+    <td>Respuesta 2:</td>
+    <td>Respuesta 2:</td>
+    <td></td>
   </tr>
   <tr>
     <td>Entidades de rescate animal:Prestará soporte y atención a ciertos casos.</td>
