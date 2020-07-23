@@ -99,7 +99,7 @@ https://juanmoralesm.typeform.com/to/IAqHx4
   <tr>
     <td>Respuesta 3: No debería de haber ley contra esto.</td>
     <td></td>
-    <td>Respuesta 3:</td>
+    <td>Respuesta 3:No debería de haber ley contra esto.</td>
     <td>Respuesta 3:</td>
     <td></td>
   </tr>
