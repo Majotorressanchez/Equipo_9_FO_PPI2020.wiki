@@ -97,7 +97,7 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <td></td>
   </tr>
   <tr>
-    <td>Respuesta 3: No debería de haber ley contra esto.</td>
+    <td>Respuesta 3: Los animales no sienten.</td>
     <td></td>
     <td>Respuesta 3:No debería de haber ley contra esto.</td>
     <td>Respuesta 3:</td>
