@@ -1,8 +1,7 @@
 # **Ohana ilio**
 
 ## **Diagrama Espina de pescado de causa y efecto**
-
-https://www.canva.com/design/DAD8zHuzJes/jckmMW9GIOGrZ2yEw_MdPw/view?utm_content=DAD8zHuzJes&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
+![](https://raw.githubusercontent.com/Majotorressanchez/Equipo_9_FO_PPI2020/master/EspinaPescado.jpg)
 
 ## **Declaración de la situación**
 
