@@ -107,16 +107,4 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <td>Permitir al usuario conocer de sobre cuáles son las entidades encargadas del maltrato y abandono.</td>
     <td>Disminuir problemas de salud pública.</td>
   </tr>
-  <tr>
-    <td></td>
-    <td>Dar a conocer los cuidados necesarios que requieren una mascota.</td>
-    <td></td>
-    <td>Mejorar la calidad de vida de los animales callejeros.</td>
-  </tr>
-    <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>Ayudar las fundaciones a tener más difusión.</td>
-  </tr>
-</table>
+  
