@@ -120,30 +120,30 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <th>10. ¿Qué esperas encontrar en nuestra aplicación?</th>
   </tr>
   <tr>
-    <td>Respuesta 1:</td>
-    <td>Respuesta 1:</td>
-    <td>Respuesta 1:</td>
-    <td>Respuesta 1:</td>
+    <td>Respuesta 1: Iría a defender al animal.</td>
+    <td>Respuesta 1: 2.000 animales en situación de calle.</td>
+    <td>Respuesta 1: Adoptar</td>
+    <td>Respuesta 1: Si</td>
     <td></td>
   </tr>
   <tr>
-    <td>Respuesta 2:</td>
-    <td>Respuesta 2:</td>
-    <td>Respuesta 2:</td>
-    <td>Respuesta 2:</td>
+    <td>Respuesta 2: No hago nada.</td>
+    <td>Respuesta 2: 6.000 animales en situación de calle.</td>
+    <td>Respuesta 2: Comprar</td>
+    <td>Respuesta 2: No</td>
     <td></td>
   </tr>
   <tr>
-    <td>Respuesta 3:</td>
-    <td>Respuesta 3:</td>
+    <td>Respuesta 3: Dejo que alguien más haga algo más.</td>
+    <td>Respuesta 3: Más de un millón de animales en situación de calle.</td>
     <td></td>
-    <td>Respuesta 3:</td>
+    <td></td>
     <td></td>
   </tr>
-    <td>Respuesta 4:</td>
+    <td>Respuesta 4: Llamo a la Sociedad Protectora De Animales</td>
     <td>Respuesta 4:</td>
     <td></td>
-    <td>Respuesta 4:</td>
+    <td></td>
     <td></td>
   </tr>
 </table>
