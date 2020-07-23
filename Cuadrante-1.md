@@ -91,16 +91,17 @@ https://juanmoralesm.typeform.com/to/IAqHx4
   </tr>
   <tr>
     <td>Respuesta 2:</td>
-    <td>Mejorar la calidad de vida de los animales en la ciudad de Medellín.</td>
+    <td></td>
     <td>Respuesta 2:</td>
     <td>Respuesta 2:</td>
     <td></td>
   </tr>
   <tr>
-    <td>Entidades de rescate animal:Prestará soporte y atención a ciertos casos.</td>
-    <td>Permite publicar la desaparición de mascotas.</td>
-    <td>Permitir al usuario apadrinar y tener un control de su estado.</td>
-    <td>Disminuir el abandono animal y el maltrato.</td>
+    <td>Respuesta 3:</td>
+    <td></td>
+    <td>Respuesta 3:</td>
+    <td>Respuesta 3:</td>
+    <td><td>
   </tr>
     <td>Patrocinadores: Ayuda monetaria.</td>
     <td>Generar conciencia del impacto que puede tener el abandono y maltrato animal.</td>
