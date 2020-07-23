@@ -83,11 +83,7 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <th>¿Darías alguna justificación a la hora de maltratar a un animal?</th>
   </tr>
   <tr>
-    <td rowspan=6>Es un proyecto para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de adopciones,
-apadrinamiento o denuncias de maltratos. Se llama Ohana ilio y permitirá al interesado mantenter un contacto permanente con las fundaciones
-encargadas de animales vulnerables y a las cuales puedes realizar aportes monetarios o alimentos. En comparación con modelos de adopción
-tradicionales, Ohana llio busca, por medio de información, concienciar a las personas del rol fundamental que tienen en la disminución del abandono
-animal.</td>
+    <td>Respuesta 1:</td>
     <td>Fundaciones: Usuario que proporciona de datos sobre los animales.</td>
     <td>Incrementar el número de adopciones.</td>
     <td>Permitir al usuario adoptar y darle una buena vida a un animal.</td>
