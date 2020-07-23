@@ -99,13 +99,13 @@ https://juanmoralesm.typeform.com/to/IAqHx4
   <tr>
     <td>Respuesta 3: Los animales no sienten.</td>
     <td></td>
-    <td>Respuesta 3:No debería de haber ley contra esto.</td>
-    <td>Respuesta 3:</td>
+    <td>Respuesta 3: No debería de haber ley contra esto.</td>
+    <td>Respuesta 3: De 1 a 2 SLMMLV.</td>
     <td></td>
   </tr>
     <td>Respuesta 4:</td>
     <td></td>
-    <td>Respuesta 4: De 1 a 2 SLMMLV.</td>
+    <td>Respuesta 4: </td>
     <td>Respuesta 4: De 10 a 15 SLMMLV.</td>
     <td></td>
   </tr>
