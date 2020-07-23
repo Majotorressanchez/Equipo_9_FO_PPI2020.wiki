@@ -105,7 +105,7 @@ https://juanmoralesm.typeform.com/to/IAqHx4
   </tr>
     <td>d.</td>
     <td></td>
-    <td>d.</td>
+    <td></td>
     <td>d. De 10 a 15 SLMMLV.</td>
     <td></td>
   </tr>
@@ -141,7 +141,7 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <td></td>
   </tr>
     <td>d. Llamo a la Sociedad Protectora De Animales</td>
-    <td>d.</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
