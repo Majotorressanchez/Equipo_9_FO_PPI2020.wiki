@@ -103,9 +103,9 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <td>Respuesta 3:</td>
     <td><td>
   </tr>
-    <td>Patrocinadores: Ayuda monetaria.</td>
-    <td>Generar conciencia del impacto que puede tener el abandono y maltrato animal.</td>
-    <td>Permitir al usuario conocer de sobre cuáles son las entidades encargadas del maltrato y abandono.</td>
-    <td>Disminuir problemas de salud pública.</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   
