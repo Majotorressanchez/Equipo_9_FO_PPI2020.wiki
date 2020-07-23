@@ -76,11 +76,11 @@ https://juanmoralesm.typeform.com/to/IAqHx4
 
 <table>
   <tr>
-    <th>¿Qué repercusiones crees que tiene el maltrato en una mascota?</th>
-    <th>¿Qué opinión tienes sobre el maltrato animal?</th>
-    <th>¿Crees que la ley debería ser más estricta con este tema?</th>
-    <th>¿Sabes de cuanto es la multa por realizar actos de crueldad hacia un animal?</th>
-    <th>¿Darías alguna justificación a la hora de maltratar a un animal?</th>
+    <th>1.¿Qué repercusiones crees que tiene el maltrato en una mascota?</th>
+    <th>2.¿Qué opinión tienes sobre el maltrato animal?</th>
+    <th>3.¿Crees que la ley debería ser más estricta con este tema?</th>
+    <th>4.¿Sabes de cuanto es la multa por realizar actos de crueldad hacia un animal?</th>
+    <th>5.¿Darías alguna justificación a la hora de maltratar a un animal?</th>
   </tr>
   <tr>
     <td>Respuesta 1:</td>
@@ -113,11 +113,11 @@ https://juanmoralesm.typeform.com/to/IAqHx4
 
 <table>
   <tr>
-    <th>¿Qué repercusiones crees que tiene el maltrato en una mascota?</th>
-    <th>¿Qué opinión tienes sobre el maltrato animal?</th>
-    <th>¿Crees que la ley debería ser más estricta con este tema?</th>
-    <th>¿Sabes de cuanto es la multa por realizar actos de crueldad hacia un animal?</th>
-    <th>¿Darías alguna justificación a la hora de maltratar a un animal?</th>
+    <th>6.¿Cómo reaccionarías al momento de ver algún caso de maltrato animal?</th>
+    <th>7.Aproximadamente cuántos animales en situación de calle crees que hay en Colombia</th>
+    <th>8.¿Prefieres adoptar o comprar?</th>
+    <th>9.¿Conoces alguna protectora animal o fundación que ayuda a los animales en situación de calle?</th>
+    <th>10.¿Qué esperas encontrar en nuestra aplicación?</th>
   </tr>
   <tr>
     <td>Respuesta 1:</td>
