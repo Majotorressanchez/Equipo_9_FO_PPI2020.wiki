@@ -105,8 +105,8 @@ https://juanmoralesm.typeform.com/to/IAqHx4
   </tr>
     <td>Respuesta 4:</td>
     <td></td>
-    <td>Respuesta 4:</td>
-    <td>Respuesta 4:</td>
+    <td>Respuesta 4: De 1 a 2 SLMMLV.</td>
+    <td>Respuesta 4: De 10 a 15 SLMMLV.</td>
     <td></td>
   </tr>
 </table>
