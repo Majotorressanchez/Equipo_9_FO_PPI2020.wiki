@@ -22,14 +22,14 @@ https://drive.google.com/file/d/1PQ8EkVXBlJJx1q500YCwrapk7N8ABx0n/view?usp=shari
 
 <table>
   <tr>
-    <th>Visión</th>
-    <th>Interesados</th>
-    <th>Necesidades</th>
-    <th>Características del producto</th>
-    <th>Beneficios</th>
+    <th>¿Qué repercusiones crees que tiene el maltrato en una mascota?</th>
+    <th>¿Qué opinión tienes sobre el maltrato animal?</th>
+    <th>¿Crees que la ley debería ser más estricta con este tema?</th>
+    <th>¿Sabes de cuanto es la multa por realizar actos de crueldad hacia un animal?</th>
+    <th>¿Darías alguna justificación a la hora de maltratar a un animal?</th>
   </tr>
   <tr>
-    <td rowspan=6>Es un proyecto para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de adopciones,
+    <td>Es un proyecto para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de adopciones,
 apadrinamiento o denuncias de maltratos. Se llama Ohana ilio y permitirá al interesado mantenter un contacto permanente con las fundaciones
 encargadas de animales vulnerables y a las cuales puedes realizar aportes monetarios o alimentos. En comparación con modelos de adopción
 tradicionales, Ohana llio busca, por medio de información, concienciar a las personas del rol fundamental que tienen en la disminución del abandono
