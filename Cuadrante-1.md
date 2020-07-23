@@ -103,7 +103,7 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <td>c. De 1 a 2 SLMMLV.</td>
     <td></td>
   </tr>
-    <td>d.</td>
+    <td></td>
     <td></td>
     <td></td>
     <td>d. De 10 a 15 SLMMLV.</td>
