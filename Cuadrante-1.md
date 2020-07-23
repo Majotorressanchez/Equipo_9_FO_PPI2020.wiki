@@ -30,7 +30,7 @@ https://drive.google.com/file/d/1PQ8EkVXBlJJx1q500YCwrapk7N8ABx0n/view?usp=shari
   </tr>
   <tr>
     <td rowspan=6>Es un proyecto para personas que desean participar en el mejoramiento de la calidad de vida de los animales abandonados, por medio de adopciones,
-apadrinamiento o denuncias de maltratos. Se llama Ohana ilio y permitirá al interesado mantenter un contacto permanente con las fundaciones
+apadrinamiento o denuncias de maltratos. Se llama Ohana ilio y permitirá al interesado mantener un contacto permanente con las fundaciones
 encargadas de animales vulnerables y a las cuales puedes realizar aportes monetarios o alimentos. En comparación con modelos de adopción
 tradicionales, Ohana llio busca, por medio de información, concienciar a las personas del rol fundamental que tienen en la disminución del abandono
 animal.</td>
@@ -83,21 +83,21 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <th>5. ¿Darías alguna justificación a la hora de maltratar a un animal?</th>
   </tr>
   <tr>
-    <td>Respuesta 1:Traumas, estrés y enfermedades.</td>
+    <td>Respuesta 1: Traumas, estrés y enfermedades.</td>
     <td></td>
-    <td>Respuesta 1:Si, aún falta más castigos para quienes maltratan animales.</td>
-    <td>Respuesta 1:No hay multas</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Respuesta 2:No tienen ninguna repercusión.</td>
-    <td></td>
-    <td>Respuesta 2:No, la ley está siendo justa.</td>
-    <td>Respuesta 2:De 5 a 50 SLMMLV.</td>
+    <td>Respuesta 1: Si, aún falta más castigos para quienes maltratan animales.</td>
+    <td>Respuesta 1: No hay multas</td>
     <td></td>
   </tr>
   <tr>
-    <td>Respuesta 3:</td>
+    <td>Respuesta 2: No tienen ninguna repercusión.</td>
+    <td></td>
+    <td>Respuesta 2: No, la ley está siendo justa.</td>
+    <td>Respuesta 2: De 5 a 50 SLMMLV.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Respuesta 3: No debería de haber ley contra esto.</td>
     <td></td>
     <td>Respuesta 3:</td>
     <td>Respuesta 3:</td>
