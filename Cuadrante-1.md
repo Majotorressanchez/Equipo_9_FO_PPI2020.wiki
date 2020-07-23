@@ -109,4 +109,42 @@ https://juanmoralesm.typeform.com/to/IAqHx4
     <td>Respuesta 4:</td>
     <td></td>
   </tr>
+</table>
+
+<table>
+  <tr>
+    <th>¿Qué repercusiones crees que tiene el maltrato en una mascota?</th>
+    <th>¿Qué opinión tienes sobre el maltrato animal?</th>
+    <th>¿Crees que la ley debería ser más estricta con este tema?</th>
+    <th>¿Sabes de cuanto es la multa por realizar actos de crueldad hacia un animal?</th>
+    <th>¿Darías alguna justificación a la hora de maltratar a un animal?</th>
+  </tr>
+  <tr>
+    <td>Respuesta 1:</td>
+    <td></td>
+    <td>Respuesta 1:</td>
+    <td>Respuesta 1:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Respuesta 2:</td>
+    <td></td>
+    <td>Respuesta 2:</td>
+    <td>Respuesta 2:</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Respuesta 3:</td>
+    <td></td>
+    <td>Respuesta 3:</td>
+    <td>Respuesta 3:</td>
+    <td></td>
+  </tr>
+    <td>Respuesta 4:</td>
+    <td></td>
+    <td>Respuesta 4:</td>
+    <td>Respuesta 4:</td>
+    <td></td>
+  </tr>
+</table>
   
