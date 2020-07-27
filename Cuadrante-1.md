@@ -9,7 +9,7 @@ El incremento del abandono animal en más de un 10% anualmente desde el 2016, pr
 
 ## **Identificación de los interesados**
 
-https://www.canva.com/design/DAD-yICyl2k/FzFZZccAIX21aaCdcxkPHg/view?utm_content=DAD-yICyl2k&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/_Matriz.gif)
 
 ## **Visión**
 
