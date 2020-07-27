@@ -148,4 +148,4 @@ https://juanmoralesm.typeform.com/to/IAqHx4
 </table>
 
 ![](https://raw.githubusercontent.com/Majotorressanchez/Equipo_9_FO_PPI2020/master/Encuesta.jpeg)
-  
+![](https://raw.githubusercontent.com/Majotorressanchez/Equipo_9_FO_PPI2020/master/Encuesta.png)
