@@ -1,15 +1,14 @@
 # **Ohana ilio**
 
 ## **Diagrama Espina de pescado de causa y efecto**
-![](https://raw.githubusercontent.com/Majotorressanchez/Equipo_9_FO_PPI2020/master/EspinaPescado.jpg)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Espina%20de%20pescado.jpg)
 
 ## **Declaración de la situación**
 
 El incremento del abandono animal en más de un 10% anualmente desde el 2016, producto del desinterés de los ciudadanos y los entes gubernamentales, ha visto impactada la calidad de vida de más de 2 millones de mascotas que se encuentran en situación de calle y que a su vez, genera problemas de salud pública.
 
 ## **Identificación de los interesados**
-
-![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/_Matriz.gif)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Ohana%20ilio/Matriz.gif)
 
 ## **Visión**
 
