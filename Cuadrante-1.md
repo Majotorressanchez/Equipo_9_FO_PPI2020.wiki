@@ -16,8 +16,6 @@ Es un proyecto para personas que desean participar en el mejoramiento de la cali
 
 ## Tablero de visión
 
-https://drive.google.com/file/d/1PQ8EkVXBlJJx1q500YCwrapk7N8ABx0n/view?usp=sharing
-
 <table>
   <tr>
     <th>Visión</th>
