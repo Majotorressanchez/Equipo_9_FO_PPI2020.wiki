@@ -43,8 +43,10 @@ Escenario 2: El usuario si está registrado.
 -	Dado que el usuario cumpla los requisitos y no esté registrado y haya elegido la mascota a adoptar entonces el sistema mandará al formulario de registro y validará los datos y podrá continuar con la adopción.
 
 5.	**Como usuario que ha reportado quiero tener estar al tanto del caso para saber cómo se ha solucionado**
-**Escenario 1:** Dado que el usuario haya reportado y haya dado la información necesaria y haya proporcionado la ubicación del caso entonces se le pasará el reporte a alguna fundación y esta se encargará de atenderlo y el usuario podrá estar al pendiente de ello
-**Escenario 2**: Dado que el usuario haya reportado y no haya dado la información necesaria y no se pueda reportar bien entonces el sistema soltará una alerta de que faltan ciertos detalles del caso y así se podrá concretar el caso y se le pasará a la fundación que se hará cargo.
+**Escenario 1:**El usuario está registrado.
+*  Dado que el usuario haya reportado y haya dado la información necesaria y haya proporcionado la ubicación del caso entonces se le pasará el reporte a alguna fundación y esta se encargará de atenderlo y el usuario podrá estar al pendiente de ello
+**Escenario 2**: El usuario cumple los requisitos y está registrado.
+* Dado que el usuario haya reportado y no haya dado la información necesaria y no se pueda reportar bien entonces el sistema soltará una alerta de que faltan ciertos detalles del caso y así se podrá concretar el caso y se le pasará a la fundación que se hará cargo.
 
 # Mapa de historias de usuario.
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Diagrama%20de%20caso%20de%20uso.jpeg)
