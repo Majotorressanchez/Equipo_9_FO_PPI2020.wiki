@@ -27,7 +27,7 @@
 
 2.	Como padrino de la mascota quiero tener la opción de poder saber de ella cuando lo desee para conocer su estado.
 
-Escenario 1: El usuario no cumple con los requisitos.
+**Escenario 1:** El usuario no cumple con los requisitos.
 * Dado que el usuario no cumpla con ciertos requisitos y no pueda cumplirlos el cierto tiempo y que además no esté registrado entonces el sistema lo devolverá a registrarse y aun así sigue sin cumplir todos los requisitos y no podrá apadrinar
 
 **Escenario 2:** El usuario cumple todos los requisitos.
@@ -53,10 +53,10 @@ Escenario 1: El usuario no cumple con los requisitos.
 5.	Como usuario que ha reportado quiero tener estar al tanto del caso para saber cómo se ha solucionado
 
 **Escenario 1:** El usuario no cumple con los requisitos.
-•	Dado que el usuario haya reportado y haya dado la información necesaria y haya proporcionado la ubicación del caso entonces se le pasará el reporte a alguna fundación y esta se encargará de atenderlo y el usuario podrá estar al pendiente de ello.
+* Dado que el usuario haya reportado y haya dado la información necesaria y haya proporcionado la ubicación del caso entonces se le pasará el reporte a alguna fundación y esta se encargará de atenderlo y el usuario podrá estar al pendiente de ello.
 
 **Escenario 2:** El usuario cumple todos los requisitos.
-•	Dado que el usuario haya reportado y no haya dado la información necesaria y no se pueda reportar bien entonces el sistema soltará una alerta de que faltan ciertos detalles del caso y así se podrá concretar el caso y se le pasará a la fundación que se hará cargo.
+* Dado que el usuario haya reportado y no haya dado la información necesaria y no se pueda reportar bien entonces el sistema soltará una alerta de que faltan ciertos detalles del caso y así se podrá concretar el caso y se le pasará a la fundación que se hará cargo.
 
 # Mapa de historias de usuario.
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Diagrama%20de%20caso%20de%20uso.jpeg)
