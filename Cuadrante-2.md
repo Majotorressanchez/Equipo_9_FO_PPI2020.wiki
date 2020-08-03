@@ -63,4 +63,4 @@
 
 # Mapa de historias de usuario.
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Diagrama%20de%20caso%20de%20uso.jpeg)
-# Prototipo de mediana fidelidad.
+# Prototipo de alta fidelidad.
