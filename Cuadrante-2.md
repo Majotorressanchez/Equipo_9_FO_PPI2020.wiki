@@ -17,37 +17,36 @@
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Donar.jpeg)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Apadrinar.jpeg)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Adoptar.jpeg)
-1.	**Como usuario del sistema, quiero una opción de donar para darle calidad de vida a las mascotas.**
-**Escenario 1**: El usuario está registrado.
+1.	Como usuario del sistema, quiero una opción de donar para darle calidad de vida a las mascotas.
+Escenario 1: El usuario está registrado.
 -	Dado que el usuario está registrado y tiene la forma de donar y tiene el dinero que él desea dar cuando llegue al momento de donar entonces deberá llenar los datos de transacción y se hará la donación y podrá saber a qué puede ser destinado el dinero.
 Escenario 2: El usuario no está registrado.
 -	Dado que el usuario no está registrado y tiene la forma de donar y los fondos cuando llegue el momento de donar entonces el sistema lo devolverá y se registrará y podrá donar perfectamente.
 
-2.	**Como padrino de la mascota quiero tener la opción de poder saber de ella cuando lo desee para conocer su estado.**
-**Escenario 1:** El usuario no cumple con los requisitos.
+2.	Como padrino de la mascota quiero tener la opción de poder saber de ella cuando lo desee para conocer su estado.
+Escenario 1: El usuario no cumple con los requisitos.
 -	Dado que el usuario no cumpla con ciertos requisitos y no pueda cumplirlos el cierto tiempo y que además no esté registrado entonces el sistema lo devolverá a registrarse y aun así sigue sin cumplir todos los requisitos y no podrá apadrinar
-**Escenario 2:** El usuario cumple todos los requisitos.
+Escenario 2: El usuario cumple todos los requisitos.
 -	Dado que el usuario cumple todos los requisitos y esté registrado y tenga los fondos suficientes entonces podrá continuar y podrá elegir la mascota y apadrinarla.
 
-3.	**Como donante a las fundaciones quiero saber a qué podrá ser destinada para saber si fue optima la donación.**
+3.	Como donante a las fundaciones quiero saber a qué podrá ser destinada para saber si fue optima la donación.
 Escenario 1: El usuario no está registrado.
 -	Dado que el usuario no esté registrado y quiera donar y tenga los fondos para la transacción entonces el sistema lo redirigirá hacía el registro y podrá donar tranquilamente y podrá saber en qué se destinará el dinero.
 Escenario 2: El usuario si está registrado.
 -	Dado que el usuario si esté registrado y quiera donar y tenga los fondos para la transacción entonces el sistema hará el pedido y recibirá el pago y el usuario podrá saber en qué se invertirá el dinero.
 
 
-4.	**Como adoptante quiero conocer el estado de la mascota para saber que necesita primordialmente.**
-**Escenario 1:** El usuario cumple los requisitos pero no está registrado.
+4.	Como adoptante quiero conocer el estado de la mascota para saber que necesita primordialmente.
+Escenario 1: El usuario cumple los requisitos pero no está registrado.
 -	Dado que el usuario cumpla los requisitos y ya esté registrado y haya elegido la mascota a adoptar entonces el sistema le mostrará los cuidados, acciones primordiales y luego validará los requisitos del usuario y podrá adoptar.
-**Escenario 2:** El usuario cumple los requisitos y está registrado.
+Escenario 2: El usuario cumple los requisitos y está registrado.
 -	Dado que el usuario cumpla los requisitos y no esté registrado y haya elegido la mascota a adoptar entonces el sistema mandará al formulario de registro y validará los datos y podrá continuar con la adopción.
 
-5.	**Como usuario que ha reportado quiero tener estar al tanto del caso para saber cómo se ha solucionado**
-
-**Escenario 1:**El usuario está registrado.
-* Dado que el usuario haya reportado y haya dado la información necesaria y haya proporcionado la ubicación del caso entonces se le pasará el reporte a alguna fundación y esta se encargará de atenderlo y el usuario podrá estar al pendiente de ello
-**Escenario 2:** El usuario cumple los requisitos y está registrado.
-* Dado que el usuario haya reportado y no haya dado la información necesaria y no se pueda reportar bien entonces el sistema soltará una alerta de que faltan ciertos detalles del caso y así se podrá concretar el caso y se le pasará a la fundación que se hará cargo.
+5.	Como usuario que ha reportado quiero tener estar al tanto del caso para saber cómo se ha solucionado
+Escenario 1: El usuario no cumple con los requisitos.
+•	Dado que el usuario haya reportado y haya dado la información necesaria y haya proporcionado la ubicación del caso entonces se le pasará el reporte a alguna fundación y esta se encargará de atenderlo y el usuario podrá estar al pendiente de ello
+Escenario 2: El usuario cumple todos los requisitos.
+•	Dado que el usuario haya reportado y no haya dado la información necesaria y no se pueda reportar bien entonces el sistema soltará una alerta de que faltan ciertos detalles del caso y así se podrá concretar el caso y se le pasará a la fundación que se hará cargo.
 
 # Mapa de historias de usuario.
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Diagrama%20de%20caso%20de%20uso.jpeg)
