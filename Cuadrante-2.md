@@ -27,7 +27,8 @@
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%2012.PNG)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%2013.PNG)
 # Prototipo de alta fidelidad 
-https://www.justinmind.com/usernote/tests/47752334/47825426/47825428/index.html#/screens/9c11fcd9-88c3-4eb3-abd9-744590484ea2
+https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.html#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724
+
 # Historia de usuario y criterios de aceptación. 
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Reportar.jpeg)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Donar.jpeg)
