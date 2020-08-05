@@ -16,8 +16,18 @@
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%201.PNG)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%202.PNG)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%203.PNG)
-![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%201.PNG)
-
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%204.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%205.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%206.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%207.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%208.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%209.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%2010.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%2011.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%2012.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%2013.PNG)
+# Prototipo de alta fidelidad 
+https://www.justinmind.com/usernote/tests/47752334/47825426/47825428/index.html#/screens/9c11fcd9-88c3-4eb3-abd9-744590484ea2
 # Historia de usuario y criterios de aceptación. 
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Reportar.jpeg)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Donar.jpeg)
