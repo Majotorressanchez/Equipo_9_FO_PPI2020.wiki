@@ -12,7 +12,11 @@
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20de%20baja%20fidelidad/Prototipo_11.jpg)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20de%20baja%20fidelidad/Prototipo_12.jpg)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20de%20baja%20fidelidad/Prototipo_13.jpg)
-
+# Prototipo de mediana fidelidad
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%201.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%202.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%203.PNG)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%201.PNG)
 
 # Historia de usuario y criterios de aceptación. 
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Reportar.jpeg)
