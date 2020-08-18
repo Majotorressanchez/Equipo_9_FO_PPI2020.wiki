@@ -43,7 +43,7 @@ https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.
 **Escenario 2:** El usuario no está registrado.
 * Dado que el usuario no está registrado y tiene la forma de donar y los fondos cuando llegue el momento de donar entonces el sistema lo devolverá y se registrará y podrá donar perfectamente.
 
-### 2.	Como padrino de la mascota quiero tener la opción de poder saber de ella cuando lo desee para conocer su estado.
+### 2.	Como usuario, quiero una opción de apadrinar una mascota en la fundación.
 
 **Escenario 1:** El usuario no cumple con los requisitos.
 * Dado que el usuario no cumpla con ciertos requisitos y no pueda cumplirlos el cierto tiempo y que además no esté registrado entonces el sistema lo devolverá a registrarse y aun así sigue sin cumplir todos los requisitos y no podrá apadrinar
@@ -51,19 +51,19 @@ https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.
 **Escenario 2:** El usuario cumple todos los requisitos.
 * Dado que el usuario cumple todos los requisitos y esté registrado y tenga los fondos suficientes entonces podrá continuar y podrá elegir la mascota y apadrinarla.
 
-### 3.	Como donante a las fundaciones quiero saber a qué podrá ser destinada para saber si fue optima la donación.
+### 3.	Como usuario quiero la opción de donar a las fundaciones.
 
 **Escenario 1:** El usuario no está registrado.
 * Dado que el usuario no esté registrado y quiera donar y tenga los fondos para la transacción entonces el sistema lo redirigirá hacía el registro y podrá donar tranquilamente y podrá saber en qué se destinará el dinero.
 
 **Escenario 2:** El usuario si está registrado.
-* Dado que el usuario si esté registrado y quiera donar y tenga los fondos para la transacción entonces el sistema hará el pedido y recibirá el pago y el usuario podrá saber en qué se invertirá el dinero.
+* Dado que el usuario si esté registrado y quiera donar y tenga los fondos para la transacción entonces el sistema hará el pedido y recibirá el pago y el usuario podrá saber en qué se podrá invertir el dinero.
 
 
-### 4.	Como adoptante quiero conocer el estado de la mascota para saber que necesita primordialmente.
+### 4.	Como adoptante quiero conocer el estado de la mascota antes de adoptarla para saber que necesita primordialmente.
 
 **Escenario 1:** El usuario cumple los requisitos pero no está registrado.
-* Dado que el usuario cumpla los requisitos y ya esté registrado y haya elegido la mascota a adoptar entonces el sistema le mostrará los cuidados, acciones primordiales y luego validará los requisitos del usuario y podrá adoptar.
+* Dado que el usuario cumpla los requisitos y no esté registrado y haya elegido la mascota a adoptar entonces el sistema le mostrará los cuidados, acciones primordiales y luego validará los requisitos del usuario y podrá adoptar.
 
 **Escenario 2:** El usuario cumple los requisitos y está registrado.
 * Dado que el usuario cumpla los requisitos y no esté registrado y haya elegido la mascota a adoptar entonces el sistema mandará al formulario de registro y validará los datos y podrá continuar con la adopción.
