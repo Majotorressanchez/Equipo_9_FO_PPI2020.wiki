@@ -12,6 +12,7 @@
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20de%20baja%20fidelidad/Prototipo_11.jpg)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20de%20baja%20fidelidad/Prototipo_12.jpg)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20de%20baja%20fidelidad/Prototipo_13.jpg)
+
 # Prototipo de mediana fidelidad
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%201.png)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%202.png)
@@ -26,17 +27,15 @@
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%2011.png)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%2012.png)
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Prototipo%20mediana%20fidelidad/Prototipo%2013.png)
+
 # Prototipo de alta fidelidad 
 https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.html#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724
 
 # Historia de usuario y criterios de aceptación. 
 
-
-
-
-
 ### 1.	Como usuario del sistema, quiero una opción de donar para darle calidad de vida a las mascotas.
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Donar.png)
+
 **Escenario 1:** El usuario está registrado.
 * Dado que el usuario está registrado y tiene la forma de donar y tiene el dinero que él desea dar cuando llegue al momento de donar entonces deberá llenar los datos de transacción y se hará la donación y podrá saber a qué puede ser destinado el dinero.
 
@@ -45,6 +44,7 @@ https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.
 
 ### 2.	Como usuario, quiero una opción de apadrinar una mascota en la fundación.
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Apadrinar.png)
+
 **Escenario 1:** El usuario no cumple con los requisitos.
 * Dado que el usuario no cumpla con ciertos requisitos y no pueda cumplirlos el cierto tiempo y que además no esté registrado entonces el sistema lo devolverá a registrarse y aun así sigue sin cumplir todos los requisitos y no podrá apadrinar
 
@@ -62,6 +62,7 @@ https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.
 
 ### 4.	Como adoptante quiero conocer el estado de la mascota antes de adoptarla para saber que necesita primordialmente.
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Adoptar.png)
+
 **Escenario 1:** El usuario cumple los requisitos pero no está registrado.
 * Dado que el usuario cumpla los requisitos y no esté registrado y haya elegido la mascota a adoptar entonces el sistema le mostrará los cuidados, acciones primordiales y luego validará los requisitos del usuario y podrá adoptar.
 
@@ -70,6 +71,7 @@ https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.
 
 ### 5.	Como usuario que ha reportado quiero tener estar al tanto del caso para saber cómo se ha solucionado
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Reportar.png)
+
 **Escenario 1:** El usuario no cumple con los requisitos.
 * Dado que el usuario haya reportado y haya dado la información necesaria y haya proporcionado la ubicación del caso entonces se le pasará el reporte a alguna fundación y esta se encargará de atenderlo y el usuario podrá estar al pendiente de ello.
 
@@ -84,4 +86,5 @@ https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.
 
 # Mapa de historias de usuario.
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Diagrama%20de%20caso%20de%20uso.jpeg)
+
 # Prototipo de alta fidelidad.
