@@ -86,5 +86,3 @@ https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.
 
 # Mapa de historias de usuario.
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Diagrama%20de%20caso%20de%20uso.jpeg)
-
-# Prototipo de alta fidelidad.
