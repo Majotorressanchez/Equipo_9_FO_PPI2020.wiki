@@ -30,13 +30,13 @@
 https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.html#/screens/d12245cc-1680-458d-89dd-4f0d7fb22724
 
 # Historia de usuario y criterios de aceptación. 
-![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Reportar.jpeg)
-![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Donar.jpeg)
-![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Apadrinar.jpeg)
-![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Adoptar.jpeg)
+
+
+
+
 
 ### 1.	Como usuario del sistema, quiero una opción de donar para darle calidad de vida a las mascotas.
-
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Donar.png)
 **Escenario 1:** El usuario está registrado.
 * Dado que el usuario está registrado y tiene la forma de donar y tiene el dinero que él desea dar cuando llegue al momento de donar entonces deberá llenar los datos de transacción y se hará la donación y podrá saber a qué puede ser destinado el dinero.
 
@@ -44,7 +44,7 @@ https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.
 * Dado que el usuario no está registrado y tiene la forma de donar y los fondos cuando llegue el momento de donar entonces el sistema lo devolverá y se registrará y podrá donar perfectamente.
 
 ### 2.	Como usuario, quiero una opción de apadrinar una mascota en la fundación.
-
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Apadrinar.png)
 **Escenario 1:** El usuario no cumple con los requisitos.
 * Dado que el usuario no cumpla con ciertos requisitos y no pueda cumplirlos el cierto tiempo y que además no esté registrado entonces el sistema lo devolverá a registrarse y aun así sigue sin cumplir todos los requisitos y no podrá apadrinar
 
@@ -61,7 +61,7 @@ https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.
 
 
 ### 4.	Como adoptante quiero conocer el estado de la mascota antes de adoptarla para saber que necesita primordialmente.
-
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Adoptar.png)
 **Escenario 1:** El usuario cumple los requisitos pero no está registrado.
 * Dado que el usuario cumpla los requisitos y no esté registrado y haya elegido la mascota a adoptar entonces el sistema le mostrará los cuidados, acciones primordiales y luego validará los requisitos del usuario y podrá adoptar.
 
@@ -69,12 +69,18 @@ https://www.justinmind.com/usernote/prototypes/47752334/47825426/47853375/index.
 * Dado que el usuario cumpla los requisitos y no esté registrado y haya elegido la mascota a adoptar entonces el sistema mandará al formulario de registro y validará los datos y podrá continuar con la adopción.
 
 ### 5.	Como usuario que ha reportado quiero tener estar al tanto del caso para saber cómo se ha solucionado
-
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Reportar.png)
 **Escenario 1:** El usuario no cumple con los requisitos.
 * Dado que el usuario haya reportado y haya dado la información necesaria y haya proporcionado la ubicación del caso entonces se le pasará el reporte a alguna fundación y esta se encargará de atenderlo y el usuario podrá estar al pendiente de ello.
 
 **Escenario 2:** El usuario cumple todos los requisitos.
 * Dado que el usuario haya reportado y no haya dado la información necesaria y no se pueda reportar bien entonces el sistema soltará una alerta de que faltan ciertos detalles del caso y así se podrá concretar el caso y se le pasará a la fundación que se hará cargo.
+
+## Flujo de tareas
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Flujo%20de%20tareas%20adoptar.jpg)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Flujo%20de%20tareas%20apadrinar.jpg)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Flujo%20de%20tareas%20denuncias.jpg)
+![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Flujo%20de%20tareas%20donaciones.jpg)
 
 # Mapa de historias de usuario.
 ![](https://github.com/Majotorressanchez/Equipo_9_FO_PPI2020/blob/master/Cuadrante%202/Diagrama%20de%20caso%20de%20uso.jpeg)
